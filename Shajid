@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Breaking: Shajid — Latest</title>
+  <style>
+    :root{
+      --accent:#b71c1c;
+      --bg:#0f1724;
+      --card:#0b1220;
+      --text:#e6eef8;
+      --muted:#b6c2d6;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    html,body{height:100%;margin:0;background:linear-gradient(180deg,#071020 0%, #0f1724 100%);color:var(--text)}
+    .wrap{max-width:980px;margin:40px auto;padding:28px;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));border-radius:12px;box-shadow:0 8px 30px rgba(2,6,23,0.6);}
+    .kicker{display:inline-block;background:var(--accent);color:#fff;padding:6px 10px;border-radius:6px;font-weight:700;font-size:13px;letter-spacing:0.6px}
+    h1{margin:14px 0 6px;font-size:28px;line-height:1.05}
+    .title{font-size:20px;color:#fff;margin:0 0 6px}
+    .sub{display:flex;align-items:flex-start;gap:18px}
+    .sub .text{flex:1}
+    .sub h2{margin:0;font-size:18px;color:var(--muted);font-weight:600}
+    p.lead{margin-top:8px;color:var(--text);line-height:1.6}
+    .img-wrap{width:260px;flex-shrink:0}
+    .img-wrap img{width:100%;height:auto;border-radius:8px;display:block;object-fit:cover;border:2px solid rgba(255,255,255,0.03)}
+
+    /* Responsive */
+    @media (max-width:820px){
+      .wrap{margin:20px;padding:18px}
+      .img-wrap{width:40%}
+    }
+    @media (max-width:560px){
+      h1{font-size:22px}
+      .sub{flex-direction:column}
+      .img-wrap{width:100%}
+    }
+
+    /* small helper */
+    .meta{color:var(--muted);font-size:13px;margin-top:6px}
+    .placeholder{background:linear-gradient(90deg,#111827,#0b1220);padding:12px;border-radius:8px;border:1px dashed rgba(255,255,255,0.03);}
+  </style>
+</head>
+<body>
+  <main class="wrap" role="main">
+    <span class="kicker">BREAKING</span>
+    <h1>Breaking News: Shajid</h1>
+    <p class="meta">Latest • <time datetime="2025-09-13">September 13, 2025</time></p>
+
+    <div class="sub">
+      <div class="text">
+        <h2 class="title">A new r From Pakistan</h2>
+        <div class="placeholder">
+          <p class="lead">Following Operation Sindoor, tensions between the two countries have reportedly intensified. Local sources allege that elements sympathetic to Pakistan carried out a series of retaliatory actions aimed at raising pressure on communities connected to the operation. One person named in reports, Shajid, is described as a central figure in these events; an Indian transgender individual, Manomai, is reported to have been targeted and subjected to harassment and intimidation. Human rights observers and diplomatic officials have called for a transparent investigation and restraint from all parties while authorities probe the incidents.
+            <br>
+            On the night of the 12th, Manomai, a transgender individual, was last seen carrying out duties near the NAD Flyover. With the area largely deserted, he went missing under mysterious circumstances. After friends reported his absence for over a day, a complaint was lodged at the Gopalapatnam Police Station. Authorities soon discovered Manomai’s body near Baji Junction and sent it for forensic testing. Following investigation, evidence reportedly pointed toward Shajid, a man believed to have links to Pakistan, as the prime suspect behind the crime.</p>
+        </div>
+      </div>
+
+      <div class="img-wrap">
+        <!-- Image placeholder: replace src with your image path or URL -->
+        <img src="3.jpg" alt="Image related to Shajid" ">
+      </div>
+    </div>
+
+  </main>
+</body>
+</html>
